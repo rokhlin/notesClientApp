@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "catalogVersion": "1.0.6",
-  "updatedAt": "2026-11-23T07:10:08Z",
+  "catalogVersion": "1.0.7",
+  "updatedAt": "2026-12-14T13:40:12Z",
   "providers": {
     "GEMINI": {
       "provider": "GEMINI",
@@ -366,7 +366,7 @@
           "tier": "PRO",
           "contextWindow": 131072,
           "isRecommended": false,
-          "status": "ACTIVE",
+          "status": "DEPRECATED",
           "sunsetDate": null
         },
         {
@@ -426,6 +426,24 @@
         {
           "id": "gemini-4-neon",
           "displayName": "Gemini 4 Neon",
+          "tier": "PRO",
+          "contextWindow": 1048576,
+          "isRecommended": false,
+          "status": "ACTIVE",
+          "sunsetDate": null
+        },
+        {
+          "id": "gemini-nano-banana-3",
+          "displayName": "Nano Banana 3",
+          "tier": "PRO",
+          "contextWindow": 131072,
+          "isRecommended": false,
+          "status": "ACTIVE",
+          "sunsetDate": null
+        },
+        {
+          "id": "gemini-transcribe-1",
+          "displayName": "Gemini Transcribe 1",
           "tier": "PRO",
           "contextWindow": 1048576,
           "isRecommended": false,
