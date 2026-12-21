@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "catalogVersion": "1.0.7",
-  "updatedAt": "2026-12-14T13:40:12Z",
+  "catalogVersion": "1.0.8",
+  "updatedAt": "2026-12-21T05:05:45Z",
   "providers": {
     "GEMINI": {
       "provider": "GEMINI",
@@ -339,7 +339,7 @@
           "tier": "PRO",
           "contextWindow": 1048576,
           "isRecommended": false,
-          "status": "ACTIVE",
+          "status": "DEPRECATED",
           "sunsetDate": null
         },
         {
@@ -348,7 +348,7 @@
           "tier": "PRO",
           "contextWindow": 1048576,
           "isRecommended": false,
-          "status": "ACTIVE",
+          "status": "DEPRECATED",
           "sunsetDate": null
         },
         {
@@ -357,7 +357,7 @@
           "tier": "PRO",
           "contextWindow": 131072,
           "isRecommended": false,
-          "status": "ACTIVE",
+          "status": "DEPRECATED",
           "sunsetDate": null
         },
         {
@@ -444,6 +444,33 @@
         {
           "id": "gemini-transcribe-1",
           "displayName": "Gemini Transcribe 1",
+          "tier": "PRO",
+          "contextWindow": 1048576,
+          "isRecommended": false,
+          "status": "ACTIVE",
+          "sunsetDate": null
+        },
+        {
+          "id": "gemini-helium",
+          "displayName": "Gemini Helium",
+          "tier": "PRO",
+          "contextWindow": 1048576,
+          "isRecommended": false,
+          "status": "ACTIVE",
+          "sunsetDate": null
+        },
+        {
+          "id": "gemini-4-helium",
+          "displayName": "Gemini 4 Helium",
+          "tier": "PRO",
+          "contextWindow": 1048576,
+          "isRecommended": false,
+          "status": "ACTIVE",
+          "sunsetDate": null
+        },
+        {
+          "id": "lyria-4",
+          "displayName": "Lyria 4",
           "tier": "PRO",
           "contextWindow": 1048576,
           "isRecommended": false,
